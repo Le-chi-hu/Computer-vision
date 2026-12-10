@@ -1,6 +1,6 @@
   # Computer Vision 電腦視覺
 
-  長庚大學電腦視覺課程的作業與課堂練習紀錄。
+  長庚大學電腦視覺課程的作業、課堂練習與期末專題紀錄。
 
   ## 目錄結構
 
@@ -11,15 +11,25 @@
   │   ├── HW3.ipynb
   │   ├── 電腦視覺hw4.ipynb
   │   └── HW5.ipynb
-  └── Practice/         # 課堂練習
-      ├── PRACTICE1.ipynb
-      ├── PRACTICE2.ipynb
-      ├── PRACTICE3.ipynb
-      ├── PRACTICE4.ipynb
-      ├── PRACTICE5.ipynb
-      ├── PRACTICE6.ipynb
-      └── Practice7/
+  ├── Practice/         # 課堂練習
+  │   ├── PRACTICE1.ipynb
+  │   ├── PRACTICE2.ipynb
+  │   ├── PRACTICE3.ipynb
+  │   ├── PRACTICE4.ipynb
+  │   ├── PRACTICE5.ipynb
+  │   ├── PRACTICE6.ipynb
+  │   └── Practice7/
+  └── Final project/    # 期末專題
+      └── mask-rcnn-and-medical-transfer-learning-siim-acr.ipynb
   ```
+
+  ## 期末專題
+
+  [胸部 X 光氣胸分割（Jupyter Notebook）](Final%20project/mask-rcnn-and-medical-transfer-learning-siim-acr.ipynb)
+
+  本專題使用 SIIM-ACR 氣胸分割資料集，以 Matterport 的 Mask R-CNN 對 DICOM 胸部 X 光影像執行實例分割。Notebook 使用肺炎偵測模型的預訓練權重進行遷移學習，涵蓋資料平衡、影像增強、分階段訓練、驗證結果視覺化，以及將預測遮罩以 RLE 編碼輸出為競賽提交檔。
+
+  [SIIM-ACR 氣胸分割競賽](https://www.kaggle.com/c/siim-acr-pneumothorax-segmentation) · [Kaggle 預訓練權重來源](https://www.kaggle.com/hmendonca/mask-rcnn-and-coco-transfer-learning-lb-0-155)
 
   ## 作業內容（HW）
 
@@ -53,7 +63,7 @@
   numpy
   pandas
   ```
-Course assignments and practice notebooks from the Computer Vision class at Chang Gung University.
+Course assignments, practice notebooks, and the final project from the Computer Vision class at Chang Gung University.
 
   ## Repository Structure
 
@@ -64,15 +74,25 @@ Course assignments and practice notebooks from the Computer Vision class at Chan
   │   ├── HW3.ipynb
   │   ├── 電腦視覺hw4.ipynb
   │   └── HW5.ipynb
-  └── Practice/         # In-class practice
-      ├── PRACTICE1.ipynb
-      ├── PRACTICE2.ipynb
-      ├── PRACTICE3.ipynb
-      ├── PRACTICE4.ipynb
-      ├── PRACTICE5.ipynb
-      ├── PRACTICE6.ipynb
-      └── Practice7/
+  ├── Practice/         # In-class practice
+  │   ├── PRACTICE1.ipynb
+  │   ├── PRACTICE2.ipynb
+  │   ├── PRACTICE3.ipynb
+  │   ├── PRACTICE4.ipynb
+  │   ├── PRACTICE5.ipynb
+  │   ├── PRACTICE6.ipynb
+  │   └── Practice7/
+  └── Final project/    # Final project
+      └── mask-rcnn-and-medical-transfer-learning-siim-acr.ipynb
   ```
+
+  ## Final Project
+
+  [Pneumothorax Segmentation in Chest X-rays (Jupyter Notebook)](Final%20project/mask-rcnn-and-medical-transfer-learning-siim-acr.ipynb)
+
+  This project uses Matterport's Mask R-CNN to segment pneumothorax in DICOM chest X-rays from the SIIM-ACR dataset. The notebook initializes the model with weights pretrained on pneumonia detection and covers dataset balancing, image augmentation, staged fine-tuning, visualization of validation predictions, and run-length encoding (RLE) of predicted masks for the competition submission.
+
+  [SIIM-ACR Pneumothorax Segmentation competition](https://www.kaggle.com/c/siim-acr-pneumothorax-segmentation) · [Kaggle source for pretrained weights](https://www.kaggle.com/hmendonca/mask-rcnn-and-coco-transfer-learning-lb-0-155)
 
   ## Homework
 
